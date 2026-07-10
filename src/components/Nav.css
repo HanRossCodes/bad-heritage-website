@@ -1,3 +1,7 @@
+.nav-list li {
+  font-size: 1.2rem;
+}
+
 .nav-list li:hover {
   opacity: 0.7;
   cursor: pointer;
